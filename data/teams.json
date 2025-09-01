@@ -1,0 +1,698 @@
+{
+  "Fulham": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862133",
+    "metadata": {
+      "official_name": "Fulham",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Arsenal": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862133",
+    "metadata": {
+      "official_name": "Arsenal",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Crystal Palace": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "Crystal Palace",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Southampton": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "Southampton",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Liverpool": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "Liverpool",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Leeds": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "Leeds",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "West Ham": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "West Ham",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Newcastle": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "Newcastle",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "West Brom": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "West Brom",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Leicester": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.862643",
+    "metadata": {
+      "official_name": "Leicester",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Tottenham": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.863647",
+    "metadata": {
+      "official_name": "Tottenham",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Everton": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.863647",
+    "metadata": {
+      "official_name": "Everton",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Brighton": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.863647",
+    "metadata": {
+      "official_name": "Brighton",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Chelsea": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.863647",
+    "metadata": {
+      "official_name": "Chelsea",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Sheffield United": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.863647",
+    "metadata": {
+      "official_name": "Sheffield United",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Wolves": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.863647",
+    "metadata": {
+      "official_name": "Wolves",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Man United": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.864131",
+    "metadata": {
+      "official_name": "Man United",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Burnley": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.864648",
+    "metadata": {
+      "official_name": "Burnley",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Aston Villa": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.864648",
+    "metadata": {
+      "official_name": "Aston Villa",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Man City": {
+    "league": "Premier League",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:50.864648",
+    "metadata": {
+      "official_name": "Man City",
+      "league": "Premier League",
+      "country": "England"
+    }
+  },
+  "Eibar": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.994824",
+    "metadata": {
+      "official_name": "Eibar",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Celta": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.994824",
+    "metadata": {
+      "official_name": "Celta",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Granada": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Granada",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Ath Bilbao": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Ath Bilbao",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Cadiz": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Cadiz",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Osasuna": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Osasuna",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Alaves": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Alaves",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Betis": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Betis",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Valladolid": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Valladolid",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Sociedad": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.995841",
+    "metadata": {
+      "official_name": "Sociedad",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Villarreal": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.996838",
+    "metadata": {
+      "official_name": "Villarreal",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Huesca": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.996838",
+    "metadata": {
+      "official_name": "Huesca",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Valencia": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.996838",
+    "metadata": {
+      "official_name": "Valencia",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Levante": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.996838",
+    "metadata": {
+      "official_name": "Levante",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Getafe": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.996838",
+    "metadata": {
+      "official_name": "Getafe",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Real Madrid": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.998530",
+    "metadata": {
+      "official_name": "Real Madrid",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Elche": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.999546",
+    "metadata": {
+      "official_name": "Elche",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Ath Madrid": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.999546",
+    "metadata": {
+      "official_name": "Ath Madrid",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Sevilla": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:54.999546",
+    "metadata": {
+      "official_name": "Sevilla",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Barcelona": {
+    "league": "La Liga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:55.001064",
+    "metadata": {
+      "official_name": "Barcelona",
+      "league": "La Liga",
+      "country": "Spain"
+    }
+  },
+  "Bayern Munich": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Bayern Munich",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Schalke 04": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Schalke 04",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Ein Frankfurt": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Ein Frankfurt",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Bielefeld": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Bielefeld",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "FC Koln": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "FC Koln",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Hoffenheim": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Hoffenheim",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Stuttgart": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Stuttgart",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Freiburg": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Freiburg",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Union Berlin": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Union Berlin",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Augsburg": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.833504",
+    "metadata": {
+      "official_name": "Augsburg",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Werder Bremen": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.834501",
+    "metadata": {
+      "official_name": "Werder Bremen",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Hertha": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.834501",
+    "metadata": {
+      "official_name": "Hertha",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Dortmund": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.834501",
+    "metadata": {
+      "official_name": "Dortmund",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "M'gladbach": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.834501",
+    "metadata": {
+      "official_name": "M'gladbach",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "RB Leipzig": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.835012",
+    "metadata": {
+      "official_name": "RB Leipzig",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Mainz": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.835012",
+    "metadata": {
+      "official_name": "Mainz",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Wolfsburg": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.835012",
+    "metadata": {
+      "official_name": "Wolfsburg",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  },
+  "Leverkusen": {
+    "league": "Bundesliga",
+    "sources": [
+      "football-data.co.uk"
+    ],
+    "scraped_at": "2025-08-18T01:00:58.835012",
+    "metadata": {
+      "official_name": "Leverkusen",
+      "league": "Bundesliga",
+      "country": "Germany"
+    }
+  }
+}

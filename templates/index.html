@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ Soccer Predictor Pro</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --secondary: #06b6d4;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8fafc;
+            --bg-tertiary: #f1f5f9;
+            --bg-card: #ffffff;
+            --bg-glass: rgba(255, 255, 255, 0.1);
+            
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #94a3b8;
+            --text-inverse: #ffffff;
+            
+            --border: #e2e8f0;
+            --border-light: #f1f5f9;
+            --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            
+            --radius: 16px;
+            --radius-sm: 8px;
+            --radius-lg: 24px;
+            
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        [data-theme="dark"] {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-tertiary: #334155;
+            --bg-card: #1e293b;
+            --bg-glass: rgba(30, 41, 59, 0.8);
+            
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #64748b;
+            --text-inverse: #0f172a;
+            
+            --border: #334155;
+            --border-light: #475569;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: var(--transition);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        .header {
+            background: var(--bg-glass);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-light);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: var(--transition);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            transition: var(--transition-fast);
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            background: var(--bg-secondary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition-fast);
+            transform: translateX(-50%);
+        }
+
+        .nav-links a:hover::after {
+            width: 80%;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(245, 158, 11, 0.05) 0%, transparent 50%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            background: linear-gradient(135deg, var(--text-primary) 0%, var(--primary) 50%, var(--secondary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            margin-bottom: 48px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 32px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-decoration: none;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-lg);
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        /* Featured Match Card */
+        .featured-match {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            margin: 48px auto;
+            max-width: 600px;
+            box-shadow: var(--shadow-xl);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .featured-match::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+        }
+
+        .match-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .match-league {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .match-teams {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .team {
+            text-align: center;
+            flex: 1;
+        }
+
+        .team-logo {
+            width: 80px;
+            height: 80px;
+            background: var(--bg-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            font-size: 2rem;
+            color: var(--primary);
+            border: 3px solid var(--border-light);
+            transition: var(--transition);
+        }
+
+        .team:hover .team-logo {
+            border-color: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .team-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-primary);
+        }
+
+        .vs {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-muted);
+            padding: 0 16px;
+        }
+
+        .match-time {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Prediction Form */
+        .prediction-section {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            margin: 48px 0;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 32px;
+            text-align: center;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .section-title i {
+            color: var(--primary);
+        }
+
+        .prediction-form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .form-group select {
+            padding: 16px 20px;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-sm);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: 1rem;
+            transition: var(--transition-fast);
+            cursor: pointer;
+        }
+
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        .form-group select:hover {
+            border-color: var(--primary);
+        }
+
+        .predict-btn {
+            grid-column: 1 / -1;
+            padding: 20px 40px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            border-radius: var(--radius);
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .predict-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .predict-btn:hover::before {
+            left: 100%;
+        }
+
+        .predict-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .predict-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Prediction Result */
+        .prediction-result {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            margin-top: 32px;
+            display: none;
+            box-shadow: var(--shadow-lg);
+            animation: slideInUp 0.5s ease-out;
+        }
+
+        .result-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .result-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .confidence-badge {
+            background: linear-gradient(135deg, var(--success), var(--secondary));
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            box-shadow: var(--shadow);
+        }
+
+        .prediction-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .prediction-card {
+            background: var(--bg-secondary);
+            border-radius: var(--radius);
+            padding: 24px;
+            text-align: center;
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+        }
+
+        .prediction-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .prediction-card h4 {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .prediction-value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .goals-prediction {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius);
+            padding: 32px;
+            text-align: center;
+        }
+
+        .goals-prediction h4 {
+            color: var(--text-primary);
+            margin-bottom: 24px;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .goals-display {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 24px;
+        }
+
+        .team-goals {
+            padding: 24px 32px;
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            min-width: 120px;
+            border: 2px solid var(--border-light);
+            transition: var(--transition);
+        }
+
+        .team-goals:hover {
+            border-color: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .separator {
+            color: var(--text-muted);
+            font-size: 2rem;
+        }
+
+        /* Dashboard Grid */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 32px;
+            margin: 48px 0;
+        }
+
+        .dashboard-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .card-title i {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+
+        /* Matches List */
+        .matches-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .match-item {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius);
+            padding: 24px;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .match-item:hover {
+            transform: translateX(8px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .match-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .match-date {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .match-league {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .match-teams {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .match-time {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        /* Odds List */
+        .odds-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .odds-item {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius);
+            padding: 24px;
+            transition: var(--transition);
+        }
+
+        .odds-item:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .odds-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .odds-teams {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-primary);
+        }
+
+        .odds-league {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .odds-values {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .odds-option {
+            text-align: center;
+            padding: 20px;
+            background: var(--bg-card);
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+        }
+
+        .odds-option:hover {
+            border-color: var(--primary);
+            transform: scale(1.02);
+        }
+
+        .odds-option-label {
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .odds-option-value {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        /* Loading States */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 60px;
+        }
+
+        .loading i {
+            font-size: 3rem;
+            color: var(--primary);
+            animation: spin 1s linear infinite;
+        }
+
+        .loading p {
+            margin-top: 16px;
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        /* Theme Toggle */
+        .theme-toggle {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-xl);
+            transition: var(--transition);
+            z-index: 1000;
+        }
+
+        .theme-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 16px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .prediction-form {
+                grid-template-columns: 1fr;
+            }
+
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .match-teams {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }
+
+            .odds-values {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .theme-toggle {
+                bottom: 20px;
+                right: 20px;
+                width: 48px;
+                height: 48px;
+                font-size: 1rem;
+            }
+        }
+
+        /* Utility Classes */
+        .text-center { text-align: center; }
+        .mb-24 { margin-bottom: 24px; }
+        .hidden { display: none; }
+        .visible { display: block; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    Soccer Predictor Pro
+                </div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#predictions">Predictions</a></li>
+                        <li><a href="#matches">Matches</a></li>
+                        <li><a href="#odds">Odds</a></li>
+                        <li><a href="#stats">Stats</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Predict Soccer Like a Pro</h1>
+                <p class="hero-subtitle">
+                    Advanced AI analyzes thousands of matches to predict outcomes with precision. 
+                    Get insights for Premier League, La Liga, and Bundesliga matches.
+                </p>
+                <a href="#predictions" class="hero-cta">
+                    <i class="fas fa-magic"></i>
+                    Start Predicting
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Match -->
+    <div class="container">
+        <div class="featured-match">
+            <div class="match-header">
+                <div class="match-league">Premier League</div>
+                <div class="match-teams">
+                    <div class="team">
+                        <div class="team-logo">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="team-name">Manchester City</div>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="team">
+                        <div class="team-logo">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="team-name">Arsenal</div>
+                    </div>
+                </div>
+                <div class="match-time">Today • 20:00 GMT</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Prediction Section -->
+            <section id="predictions" class="prediction-section">
+                <h2 class="section-title">
+                    <i class="fas fa-crystal-ball"></i>
+                    Match Prediction
+                </h2>
+                
+                <form class="prediction-form" id="predictionForm">
+                    <div class="form-group">
+                        <label for="league">League</label>
+                        <select id="league" required>
+                            <option value="">Select League</option>
+                            <option value="Premier League">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</option>
+                            <option value="La Liga">🇪🇸 La Liga</option>
+                            <option value="Bundesliga">🇩🇪 Bundesliga</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="homeTeam">Home Team</label>
+                        <select id="homeTeam" required>
+                            <option value="">Select Home Team</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="awayTeam">Away Team</label>
+                        <select id="awayTeam" required>
+                            <option value="">Select Away Team</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="predict-btn" id="predictBtn">
+                        <i class="fas fa-magic"></i>
+                        Predict Match
+                    </button>
+                </form>
+
+                <!-- Loading State -->
+                <div class="loading" id="loading">
+                    <i class="fas fa-spinner"></i>
+                    <p>Analyzing match data...</p>
+                </div>
+
+                <!-- Prediction Result -->
+                <div class="prediction-result" id="predictionResult">
+                    <div class="result-header">
+                        <h3 class="result-title">Prediction Result</h3>
+                        <div class="confidence-badge" id="confidenceBadge">85%</div>
+                    </div>
+                    
+                    <div class="prediction-details">
+                        <div class="prediction-card">
+                            <h4>Predicted Outcome</h4>
+                            <div class="prediction-value" id="predictedOutcome">Home Win</div>
+                        </div>
+                        <div class="prediction-card">
+                            <h4>Home Win Probability</h4>
+                            <div class="prediction-value" id="homeWinProb">65%</div>
+                        </div>
+                        <div class="prediction-card">
+                            <h4>Draw Probability</h4>
+                            <div class="prediction-value" id="drawProb">20%</div>
+                        </div>
+                        <div class="prediction-card">
+                            <h4>Away Win Probability</h4>
+                            <div class="prediction-value" id="awayWinProb">15%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="goals-prediction">
+                        <h4>Predicted Goals</h4>
+                        <div class="goals-display">
+                            <div class="team-goals" id="homeGoals">2</div>
+                            <div class="separator">-</div>
+                            <div class="team-goals" id="awayGoals">1</div>
+                        </div>
+                        <p style="color: var(--text-secondary); font-weight: 600;">
+                            Total Goals: <span id="totalGoals" style="color: var(--secondary); font-weight: 700;">3</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Upcoming Matches -->
+                <div class="dashboard-card">
+                    <h3 class="card-title">
+                        <i class="fas fa-calendar-alt"></i>
+                        Upcoming Matches
+                    </h3>
+                    <div class="matches-list" id="upcomingMatches">
+                        <!-- Matches will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Live Odds -->
+                <div class="dashboard-card">
+                    <h3 class="card-title">
+                        <i class="fas fa-chart-line"></i>
+                        Live Odds
+                    </h3>
+                    <div class="odds-list" id="liveOdds">
+                        <!-- Odds will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script>
+        // Global variables
+        let teamsData = {};
+        let currentPrediction = null;
+        let isDarkTheme = false;
+
+        // Initialize application
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeApp();
+            setupThemeToggle();
+        });
+
+        function setupThemeToggle() {
+            const themeToggle = document.getElementById('themeToggle');
+            const icon = themeToggle.querySelector('i');
+            
+            themeToggle.addEventListener('click', function() {
+                isDarkTheme = !isDarkTheme;
+                document.body.setAttribute('data-theme', isDarkTheme ? 'dark' : 'light');
+                icon.className = isDarkTheme ? 'fas fa-sun' : 'fas fa-moon';
+            });
+        }
+
+        async function initializeApp() {
+            try {
+                // Load upcoming matches
+                await loadUpcomingMatches();
+                
+                // Load live odds
+                await loadLiveOdds();
+                
+                // Setup event listeners
+                setupEventListeners();
+                
+                console.log('Application initialized successfully');
+            } catch (error) {
+                console.error('Error initializing application:', error);
+            }
+        }
+
+        function setupEventListeners() {
+            // League selection change
+            document.getElementById('league').addEventListener('change', function() {
+                const league = this.value;
+                if (league) {
+                    loadTeamsForLeague(league);
+                }
+            });
+
+            // Form submission
+            document.getElementById('predictionForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                predictMatch();
+            });
+        }
+
+        async function loadTeamsForLeague(league) {
+            try {
+                const homeTeamSelect = document.getElementById('homeTeam');
+                const awayTeamSelect = document.getElementById('awayTeam');
+                
+                // Clear existing options
+                homeTeamSelect.innerHTML = '<option value="">Select Home Team</option>';
+                awayTeamSelect.innerHTML = '<option value="">Select Away Team</option>';
+                
+                // Get teams for the selected league
+                const response = await fetch(`/api/teams/${league.toLowerCase().replace(' ', '_')}`);
+                const teams = await response.json();
+                
+                if (Array.isArray(teams)) {
+                    teams.forEach(team => {
+                        // Add to home team select
+                        const homeOption = document.createElement('option');
+                        homeOption.value = team;
+                        homeOption.textContent = team;
+                        homeTeamSelect.appendChild(homeOption);
+                        
+                        // Add to away team select
+                        const awayOption = document.createElement('option');
+                        awayOption.value = team;
+                        awayOption.textContent = team;
+                        awayTeamSelect.appendChild(awayOption);
+                    });
+                }
+            } catch (error) {
+                console.error('Error loading teams:', error);
+            }
+        }
+
+        async function predictMatch() {
+            const form = document.getElementById('predictionForm');
+            const formData = new FormData(form);
+            
+            const homeTeam = document.getElementById('homeTeam').value;
+            const awayTeam = document.getElementById('awayTeam').value;
+            const league = document.getElementById('league').value;
+            
+            if (!homeTeam || !awayTeam || !league) {
+                alert('Please fill in all fields');
+                return;
+            }
+            
+            if (homeTeam === awayTeam) {
+                alert('Home and away teams cannot be the same');
+                return;
+            }
+            
+            // Show loading state
+            showLoading(true);
+            hidePredictionResult();
+            
+            try {
+                const response = await fetch('/api/predict', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        home_team: homeTeam,
+                        away_team: awayTeam,
+                        league: league
+                    })
+                });
+                
+                const prediction = await response.json();
+                
+                if (prediction.error) {
+                    throw new Error(prediction.error);
+                }
+                
+                // Store prediction and display result
+                currentPrediction = prediction;
+                displayPredictionResult(prediction);
+                
+            } catch (error) {
+                console.error('Error predicting match:', error);
+                alert('Error predicting match: ' + error.message);
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        function displayPredictionResult(prediction) {
+            // Update match info
+            document.getElementById('homeTeamName').textContent = prediction.home_team;
+            document.getElementById('awayTeamName').textContent = prediction.away_team;
+            document.getElementById('homeTeamLeague').textContent = prediction.league;
+            document.getElementById('awayTeamLeague').textContent = prediction.league;
+            
+            // Update prediction details
+            document.getElementById('predictedOutcome').textContent = formatOutcome(prediction.predicted_outcome);
+            document.getElementById('homeWinProb').textContent = (prediction.probabilities.home_win * 100).toFixed(1) + '%';
+            document.getElementById('drawProb').textContent = (prediction.probabilities.draw * 100).toFixed(1) + '%';
+            document.getElementById('awayWinProb').textContent = (prediction.probabilities.away_win * 100).toFixed(1) + '%';
+            
+            // Update confidence
+            document.getElementById('confidenceBadge').textContent = (prediction.confidence * 100).toFixed(0) + '%';
+            
+            // Update goals prediction
+            if (prediction.predicted_goals) {
+                document.getElementById('homeGoals').textContent = prediction.predicted_goals.home_goals;
+                document.getElementById('awayGoals').textContent = prediction.predicted_goals.away_goals;
+                document.getElementById('totalGoals').textContent = prediction.predicted_goals.total_goals;
+            }
+            
+            // Show result
+            showPredictionResult();
+        }
+
+        function formatOutcome(outcome) {
+            switch(outcome) {
+                case 'home_win': return 'Home Win';
+                case 'away_win': return 'Away Win';
+                case 'draw': return 'Draw';
+                default: return outcome;
+            }
+        }
+
+        async function loadUpcomingMatches() {
+            try {
+                const response = await fetch('/api/upcoming-matches');
+                const matches = await response.json();
+                
+                const matchesContainer = document.getElementById('upcomingMatches');
+                matchesContainer.innerHTML = '';
+                
+                matches.slice(0, 5).forEach(match => {
+                    const matchElement = createMatchElement(match);
+                    matchesContainer.appendChild(matchElement);
+                });
+                
+            } catch (error) {
+                console.error('Error loading upcoming matches:', error);
+            }
+        }
+
+        function createMatchElement(match) {
+            const matchDiv = document.createElement('div');
+            matchDiv.className = 'match-item';
+            
+            const matchDate = new Date(match.date);
+            const formattedDate = matchDate.toLocaleDateString('en-US', { 
+                weekday: 'short', 
+                month: 'short', 
+                day: 'numeric' 
+            });
+            
+            matchDiv.innerHTML = `
+                <div class="match-header">
+                    <span class="match-date">${formattedDate}</span>
+                    <span class="match-league">${match.league}</span>
+                </div>
+                <div class="match-teams">
+                    <span>${match.home_team}</span>
+                    <span class="match-time">${match.time}</span>
+                    <span>${match.away_team}</span>
+                </div>
+            `;
+            
+            return matchDiv;
+        }
+
+        async function loadLiveOdds() {
+            try {
+                const response = await fetch('/api/live-odds');
+                const odds = await response.json();
+                
+                const oddsContainer = document.getElementById('liveOdds');
+                oddsContainer.innerHTML = '';
+                
+                odds.slice(0, 5).forEach(odd => {
+                    const oddElement = createOddsElement(odd);
+                    oddsContainer.appendChild(oddElement);
+                });
+                
+            } catch (error) {
+                console.error('Error loading live odds:', error);
+            }
+        }
+
+        function createOddsElement(odd) {
+            const oddDiv = document.createElement('div');
+            oddDiv.className = 'odds-item';
+            
+            oddDiv.innerHTML = `
+                <div class="odds-header">
+                    <div class="odds-teams">${odd.home_team} vs ${odd.away_team}</div>
+                    <div class="odds-league">${odd.league}</div>
+                </div>
+                <div class="odds-values">
+                    <div class="odds-option">
+                        <div class="odds-option-label">Home</div>
+                        <div class="odds-option-value">${odd.odds.home_win}</div>
+                    </div>
+                    <div class="odds-option">
+                        <div class="odds-option-label">Draw</div>
+                        <div class="odds-option-value">${odd.odds.draw}</div>
+                    </div>
+                    <div class="odds-option">
+                        <div class="odds-option-label">Away</div>
+                        <div class="odds-option-value">${odd.odds.away_win}</div>
+                    </div>
+                </div>
+            `;
+            
+            return oddDiv;
+        }
+
+        // Utility functions
+        function showLoading(show) {
+            const loading = document.getElementById('loading');
+            const predictBtn = document.getElementById('predictBtn');
+            
+            if (show) {
+                loading.style.display = 'block';
+                predictBtn.disabled = true;
+                predictBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Predicting...';
+            } else {
+                loading.style.display = 'none';
+                predictBtn.disabled = false;
+                predictBtn.innerHTML = '<i class="fas fa-magic"></i> Predict Match';
+            }
+        }
+
+        function showPredictionResult() {
+            document.getElementById('predictionResult').style.display = 'block';
+            document.getElementById('predictionResult').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function hidePredictionResult() {
+            document.getElementById('predictionResult').style.display = 'none';
+        }
+
+        // Auto-refresh data every 5 minutes
+        setInterval(() => {
+            loadUpcomingMatches();
+            loadLiveOdds();
+        }, 5 * 60 * 1000);
+    </script>
+</body>
+</html>

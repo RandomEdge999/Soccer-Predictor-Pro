@@ -1,0 +1,15 @@
+{
+  "total_samples": 1066,
+  "total_features": 40,
+  "best_model": "Random Forest",
+  "best_score": 1.0,
+  "training_timestamp": "2025-08-18T00:22:38.707394",
+  "system_info": {
+    "cpu_cores": 16,
+    "memory_gb": 15.40487289428711,
+    "gpu_count": 1,
+    "gpu_names": [
+      "NVIDIA GeForce RTX 3080 Laptop GPU"
+    ]
+  }
+}

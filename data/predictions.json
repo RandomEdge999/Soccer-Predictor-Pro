@@ -1,0 +1,74 @@
+[
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names seen at fit time, yet now missing:\n- away_score\n- goal_difference\n- home_score\n- total_goals\n",
+    "home_team": "Real Madrid",
+    "away_team": "Barcelona",
+    "league": "La Liga"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names seen at fit time, yet now missing:\n- away_score\n- goal_difference\n- home_score\n- total_goals\n",
+    "home_team": "Real Madrid",
+    "away_team": "Barcelona",
+    "league": "La Liga"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names seen at fit time, yet now missing:\n- away_score\n- goal_difference\n- home_score\n- total_goals\n",
+    "home_team": "Manchester City",
+    "away_team": "Arsenal",
+    "league": "Premier League"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names seen at fit time, yet now missing:\n- away_score\n- goal_difference\n- home_score\n- total_goals\n",
+    "home_team": "Manchester United",
+    "away_team": "Arsenal",
+    "league": "Premier League"
+  },
+  {
+    "error": "'primary'",
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "league": "Premier League"
+  },
+  {
+    "error": "'primary'",
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "league": "Premier League"
+  },
+  {
+    "error": "'primary'",
+    "home_team": "Tottenham",
+    "away_team": "Fulham",
+    "league": "Premier League"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names unseen at fit time:\n- away_team\n- home_team\n- league\n",
+    "home_team": "Arsenal",
+    "away_team": "Fulham",
+    "league": "Premier League"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names unseen at fit time:\n- away_team\n- home_team\n- league\n",
+    "home_team": "Real Madrid",
+    "away_team": "Barcelona",
+    "league": "La Liga"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names unseen at fit time:\n- away_team\n- home_team\n- league\n",
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "league": "Premier League"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names unseen at fit time:\n- away_team\n- home_team\n- league\n",
+    "home_team": "Wolves",
+    "away_team": "Crystal Palace",
+    "league": "Premier League"
+  },
+  {
+    "error": "The feature names should match those that were passed during fit.\nFeature names unseen at fit time:\n- away_team\n- home_team\n- league\n",
+    "home_team": "Wolves",
+    "away_team": "Tottenham",
+    "league": "Premier League"
+  }
+]

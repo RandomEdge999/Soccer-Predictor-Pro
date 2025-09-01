@@ -1,0 +1,4758 @@
+{
+  "Fulham": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "West Brom",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "West Brom",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Brighton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Brighton",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWDDLLDDDD",
+    "points_last_10": 12,
+    "goals_for_last_10": 8,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 6,
+    "last_updated": "2025-08-18T01:01:40.670088"
+  },
+  "Arsenal": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Man United",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Man United",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Brighton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Brighton",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Wolves",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Wolves",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Liverpool",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Liverpool",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "DDWWLLLLWW",
+    "points_last_10": 14,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.670088"
+  },
+  "Crystal Palace": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Wolves",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Wolves",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Wolves",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Wolves",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Fulham",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Fulham",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Newcastle",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Newcastle",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLWWDDDDLL",
+    "points_last_10": 10,
+    "goals_for_last_10": 4,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 6,
+    "last_updated": "2025-08-18T01:01:40.670595"
+  },
+  "Southampton": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "West Ham",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "West Ham",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 3,
+        "opponent": "Man United",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 3,
+        "opponent": "Man United",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Fulham",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Fulham",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "DDLLDDLLDD",
+    "points_last_10": 6,
+    "goals_for_last_10": 6,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 6,
+    "last_updated": "2025-08-18T01:01:40.670595"
+  },
+  "Liverpool": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "West Ham",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "West Ham",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "West Ham",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "West Ham",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Newcastle",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Newcastle",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Brighton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Brighton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Arsenal",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Arsenal",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWWWDDDDWW",
+    "points_last_10": 22,
+    "goals_for_last_10": 18,
+    "goals_against_last_10": 8,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.670595"
+  },
+  "Leeds": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 0,
+        "opponent": "West Brom",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 0,
+        "opponent": "West Brom",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Everton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Everton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWWWWWWWWW",
+    "points_last_10": 30,
+    "goals_for_last_10": 22,
+    "goals_against_last_10": 2,
+    "clean_sheets_last_10": 8,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.671605"
+  },
+  "West Ham": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Liverpool",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Liverpool",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Brighton",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Brighton",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLLLWWDDDD",
+    "points_last_10": 10,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.672606"
+  },
+  "Newcastle": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Everton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Everton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Tottenham",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Tottenham",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Wolves",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Wolves",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDWWWWDDDD",
+    "points_last_10": 18,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 4,
+    "clean_sheets_last_10": 6,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.672606"
+  },
+  "West Brom": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Fulham",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Fulham",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 5,
+        "opponent": "Leeds",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 5,
+        "opponent": "Leeds",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Liverpool",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Liverpool",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Brighton",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Brighton",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDLLWWDDWW",
+    "points_last_10": 16,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.672606"
+  },
+  "Leicester": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Leeds",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Leeds",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Fulham",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Fulham",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Arsenal",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Arsenal",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLLLDDDDLL",
+    "points_last_10": 4,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 20,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.673603"
+  },
+  "Tottenham": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Brighton",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Brighton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Wolves",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Wolves",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLDDWWLLDD",
+    "points_last_10": 10,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.673603"
+  },
+  "Everton": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Newcastle",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Newcastle",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Leeds",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Leeds",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLLLDDWWWW",
+    "points_last_10": 14,
+    "goals_for_last_10": 8,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.673603"
+  },
+  "Brighton": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Tottenham",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Tottenham",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Arsenal",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Arsenal",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "West Ham",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "West Ham",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "West Brom",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "West Brom",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWLLDDDDLL",
+    "points_last_10": 10,
+    "goals_for_last_10": 8,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.674610"
+  },
+  "Chelsea": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Tottenham",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Tottenham",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Aston Villa",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Man United",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Man United",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWWWDDDDDD",
+    "points_last_10": 18,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 2,
+    "clean_sheets_last_10": 8,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.674610"
+  },
+  "Sheffield United": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Man City",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Man City",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Man City",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Man City",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Burnley",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Burnley",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "West Brom",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "West Brom",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Liverpool",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLLLLLLLLL",
+    "points_last_10": 0,
+    "goals_for_last_10": 0,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 10,
+    "last_updated": "2025-08-18T01:01:40.675609"
+  },
+  "Wolves": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Crystal Palace",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Crystal Palace",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Crystal Palace",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Man United",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Man United",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Arsenal",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Arsenal",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Tottenham",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Tottenham",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWLLLLWWDD",
+    "points_last_10": 14,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 8,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.675609"
+  },
+  "Man United": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Arsenal",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Arsenal",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Wolves",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Wolves",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 2,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 2,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDWWWWDDLL",
+    "points_last_10": 16,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 8,
+    "clean_sheets_last_10": 6,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.675609"
+  },
+  "Burnley": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Chelsea",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Chelsea",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 5,
+        "opponent": "Man City",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 5,
+        "opponent": "Man City",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 4,
+        "opponent": "Tottenham",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 4,
+        "opponent": "Tottenham",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLLLWWLLLL",
+    "points_last_10": 6,
+    "goals_for_last_10": 2,
+    "goals_against_last_10": 28,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 8,
+    "last_updated": "2025-08-18T01:01:40.675609"
+  },
+  "Aston Villa": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "West Ham",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "West Ham",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Southampton",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Chelsea",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Fulham",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Fulham",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Leeds",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Leeds",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLWWDDWWWW",
+    "points_last_10": 20,
+    "goals_for_last_10": 14,
+    "goals_against_last_10": 6,
+    "clean_sheets_last_10": 6,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.675609"
+  },
+  "Man City": {
+    "league": "Premier League",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sheffield United",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 0,
+        "opponent": "Burnley",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 5,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 5,
+        "opponent": "Leicester",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "West Ham",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "West Ham",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWWWWWLLWW",
+    "points_last_10": 24,
+    "goals_for_last_10": 22,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 6,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.675609"
+  },
+  "Eibar": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Betis",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Betis",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Cadiz",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Cadiz",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Sevilla",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Sevilla",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWLLLLLLDD",
+    "points_last_10": 8,
+    "goals_for_last_10": 6,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 6,
+    "last_updated": "2025-08-18T01:01:40.677119"
+  },
+  "Celta": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Granada",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Granada",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Huesca",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Huesca",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Levante",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Levante",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Granada",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Granada",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDWWWWWWDD",
+    "points_last_10": 22,
+    "goals_for_last_10": 16,
+    "goals_against_last_10": 6,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.677119"
+  },
+  "Granada": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Celta",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Celta",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Valencia",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Valencia",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Celta",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Celta",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDWWLLWWWW",
+    "points_last_10": 20,
+    "goals_for_last_10": 14,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.678130"
+  },
+  "Ath Bilbao": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Sociedad",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Sociedad",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Sevilla",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Sevilla",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Getafe",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Getafe",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLWWLLDDDD",
+    "points_last_10": 10,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 14,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.678130"
+  },
+  "Cadiz": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 4,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 4,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Eibar",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Eibar",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Betis",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Betis",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLWWDDDDLL",
+    "points_last_10": 10,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.678718"
+  },
+  "Osasuna": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Alaves",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Alaves",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 4,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 4,
+        "opponent": "Barcelona",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Levante",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Levante",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Alaves",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Alaves",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "DDLLLLLLWW",
+    "points_last_10": 8,
+    "goals_for_last_10": 8,
+    "goals_against_last_10": 22,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.678718"
+  },
+  "Alaves": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Osasuna",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Osasuna",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Barcelona",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Barcelona",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Getafe",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Getafe",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Villarreal",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Villarreal",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "DDDDDDLLWW",
+    "points_last_10": 12,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.678718"
+  },
+  "Betis": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Eibar",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Eibar",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 3,
+        "goals_against": 4,
+        "opponent": "Levante",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 3,
+        "goals_against": 4,
+        "opponent": "Levante",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Getafe",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Getafe",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 3,
+        "opponent": "Real Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 3,
+        "opponent": "Real Madrid",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLLLLLWWLL",
+    "points_last_10": 6,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 24,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.679727"
+  },
+  "Valladolid": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Huesca",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Huesca",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Ath Bilbao",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 2,
+        "goals_against": 2,
+        "opponent": "Ath Bilbao",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Celta",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Celta",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLDDLLDDDD",
+    "points_last_10": 6,
+    "goals_for_last_10": 8,
+    "goals_against_last_10": 14,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.679727"
+  },
+  "Sociedad": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Ath Bilbao",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Ath Bilbao",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Villarreal",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Villarreal",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Villarreal",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Villarreal",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Valencia",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Valencia",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Elche",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Elche",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWDDDDLLWW",
+    "points_last_10": 16,
+    "goals_for_last_10": 12,
+    "goals_against_last_10": 6,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.679727"
+  },
+  "Villarreal": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Alaves",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Alaves",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Sociedad",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Sociedad",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Sevilla",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Sevilla",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Sociedad",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Sociedad",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWDDLLDDLL",
+    "points_last_10": 10,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 14,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.679727"
+  },
+  "Huesca": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Celta",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Celta",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Valladolid",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Valladolid",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Sevilla",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Sevilla",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLLLDDWWLL",
+    "points_last_10": 8,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.680724"
+  },
+  "Valencia": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Granada",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Granada",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Elche",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Elche",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sociedad",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Sociedad",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Ath Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Getafe",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Getafe",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLWWWWLLLL",
+    "points_last_10": 12,
+    "goals_for_last_10": 6,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.680724"
+  },
+  "Levante": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Celta",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Celta",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 3,
+        "opponent": "Betis",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 3,
+        "opponent": "Betis",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Valladolid",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Valladolid",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Osasuna",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Osasuna",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLWWWWDDWW",
+    "points_last_10": 20,
+    "goals_for_last_10": 20,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.681233"
+  },
+  "Getafe": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Alaves",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Alaves",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Ath Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Ath Madrid",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Ath Bilbao",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Ath Bilbao",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Betis",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Betis",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Valencia",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Valencia",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDLLDDWWWW",
+    "points_last_10": 16,
+    "goals_for_last_10": 14,
+    "goals_against_last_10": 4,
+    "clean_sheets_last_10": 6,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.681233"
+  },
+  "Real Madrid": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Huesca",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Huesca",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Elche",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Valladolid",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Levante",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Levante",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Alaves",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Alaves",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWDDWWLLLL",
+    "points_last_10": 14,
+    "goals_for_last_10": 16,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.681233"
+  },
+  "Elche": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Real Madrid",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Eibar",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Eibar",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Valencia",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Valencia",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Cadiz",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Cadiz",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Granada",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Granada",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "DDWWLLDDLL",
+    "points_last_10": 10,
+    "goals_for_last_10": 8,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.681233"
+  },
+  "Ath Madrid": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Osasuna",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Osasuna",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 2,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 2,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Getafe",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Getafe",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Huesca",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Huesca",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Valencia",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Valencia",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWWWWWDDWW",
+    "points_last_10": 26,
+    "goals_for_last_10": 18,
+    "goals_against_last_10": 6,
+    "clean_sheets_last_10": 6,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.682236"
+  },
+  "Sevilla": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Ath Bilbao",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Ath Bilbao",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Eibar",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Eibar",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Villarreal",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Villarreal",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Huesca",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Huesca",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Cadiz",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLWWWWWWWW",
+    "points_last_10": 24,
+    "goals_for_last_10": 18,
+    "goals_against_last_10": 6,
+    "clean_sheets_last_10": 6,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.682236"
+  },
+  "Barcelona": {
+    "league": "La Liga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Alaves",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Alaves",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Ath Bilbao",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Ath Bilbao",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Eibar",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Eibar",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 0,
+        "opponent": "Osasuna",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 0,
+        "opponent": "Osasuna",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Granada",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Granada",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDWWDDWWLL",
+    "points_last_10": 16,
+    "goals_for_last_10": 18,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.682236"
+  },
+  "Bayern Munich": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "FC Koln",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "FC Koln",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Hoffenheim",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Hoffenheim",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Stuttgart",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Stuttgart",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Hoffenheim",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Hoffenheim",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 1,
+        "opponent": "FC Koln",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 1,
+        "opponent": "FC Koln",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWWWWWLLWW",
+    "points_last_10": 24,
+    "goals_for_last_10": 30,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.682236"
+  },
+  "Schalke 04": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Stuttgart",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Stuttgart",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Werder Bremen",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Werder Bremen",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "M'gladbach",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "M'gladbach",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 5,
+        "opponent": "Stuttgart",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 5,
+        "opponent": "Stuttgart",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Werder Bremen",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Werder Bremen",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDDDLLLLLL",
+    "points_last_10": 4,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 28,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.683237"
+  },
+  "Ein Frankfurt": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Werder Bremen",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Werder Bremen",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Hertha",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Hertha",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 3,
+        "goals_against": 3,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 3,
+        "goals_against": 3,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Werder Bremen",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Werder Bremen",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Hertha",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Hertha",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "DDWWDDLLWW",
+    "points_last_10": 16,
+    "goals_for_last_10": 22,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.683237"
+  },
+  "Bielefeld": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Dortmund",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Dortmund",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "FC Koln",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "FC Koln",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Dortmund",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Dortmund",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "FC Koln",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "FC Koln",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLLLLLLLWW",
+    "points_last_10": 6,
+    "goals_for_last_10": 6,
+    "goals_against_last_10": 20,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.683237"
+  },
+  "FC Koln": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Bayern Munich",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Bayern Munich",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Dortmund",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Dortmund",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 5,
+        "opponent": "Bayern Munich",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 5,
+        "opponent": "Bayern Munich",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLWWWWLLLL",
+    "points_last_10": 12,
+    "goals_for_last_10": 14,
+    "goals_against_last_10": 20,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.683237"
+  },
+  "Hoffenheim": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Bayern Munich",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Bayern Munich",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Mainz",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Mainz",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Bayern Munich",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Bayern Munich",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Werder Bremen",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Werder Bremen",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLDDDDWWDD",
+    "points_last_10": 12,
+    "goals_for_last_10": 16,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.684237"
+  },
+  "Stuttgart": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Mainz",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Mainz",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Bayern Munich",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Bayern Munich",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Mainz",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Mainz",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "DDWWLLWWWW",
+    "points_last_10": 20,
+    "goals_for_last_10": 26,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.684237"
+  },
+  "Freiburg": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Wolfsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 3,
+        "opponent": "Wolfsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Wolfsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Wolfsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLDDWWDDDD",
+    "points_last_10": 12,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 14,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.684237"
+  },
+  "Union Berlin": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "M'gladbach",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "M'gladbach",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 3,
+        "goals_against": 3,
+        "opponent": "Ein Frankfurt",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 3,
+        "goals_against": 3,
+        "opponent": "Ein Frankfurt",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Hoffenheim",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Hoffenheim",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "M'gladbach",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "M'gladbach",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDDDDDDDDD",
+    "points_last_10": 10,
+    "goals_for_last_10": 14,
+    "goals_against_last_10": 14,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.685243"
+  },
+  "Augsburg": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Mainz",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Mainz",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Dortmund",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Dortmund",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Mainz",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Mainz",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWLLDDWWLL",
+    "points_last_10": 14,
+    "goals_for_last_10": 14,
+    "goals_against_last_10": 16,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.685243"
+  },
+  "Werder Bremen": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Ein Frankfurt",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Ein Frankfurt",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 3,
+        "goals_against": 5,
+        "opponent": "Wolfsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 3,
+        "goals_against": 5,
+        "opponent": "Wolfsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Ein Frankfurt",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Ein Frankfurt",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "DDDDLLWWWW",
+    "points_last_10": 16,
+    "goals_for_last_10": 20,
+    "goals_against_last_10": 18,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.686239"
+  },
+  "Hertha": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Ein Frankfurt",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Ein Frankfurt",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Wolfsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Wolfsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Ein Frankfurt",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Ein Frankfurt",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLDDLLLLLL",
+    "points_last_10": 2,
+    "goals_for_last_10": 6,
+    "goals_against_last_10": 20,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.686239"
+  },
+  "Dortmund": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Bielefeld",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Bielefeld",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "FC Koln",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "FC Koln",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Augsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Augsburg",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "WWWWLLWWLL",
+    "points_last_10": 18,
+    "goals_for_last_10": 18,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.686239"
+  },
+  "M'gladbach": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "RB Leipzig",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "RB Leipzig",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 4,
+        "goals_against": 1,
+        "opponent": "Schalke 04",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 3,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 2,
+        "goals_against": 3,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Union Berlin",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWDDWWLLDD",
+    "points_last_10": 16,
+    "goals_for_last_10": 18,
+    "goals_against_last_10": 12,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.686239"
+  },
+  "RB Leipzig": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "M'gladbach",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "M'gladbach",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Leverkusen",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 1,
+        "goals_against": 0,
+        "opponent": "Leverkusen",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 2,
+        "opponent": "M'gladbach",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 2,
+        "opponent": "M'gladbach",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Leverkusen",
+        "venue": "Away"
+      }
+    ],
+    "form_string": "LLWWWWWWDD",
+    "points_last_10": 20,
+    "goals_for_last_10": 14,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 2,
+    "last_updated": "2025-08-18T01:01:40.687751"
+  },
+  "Mainz": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Augsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 3,
+        "opponent": "Augsburg",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Hoffenheim",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Hoffenheim",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Stuttgart",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 2,
+        "opponent": "Stuttgart",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Stuttgart",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 4,
+        "opponent": "Stuttgart",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLDDLLLLLL",
+    "points_last_10": 2,
+    "goals_for_last_10": 6,
+    "goals_against_last_10": 22,
+    "clean_sheets_last_10": 0,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.687751"
+  },
+  "Wolfsburg": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 0,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 3,
+        "opponent": "Werder Bremen",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 5,
+        "goals_against": 3,
+        "opponent": "Werder Bremen",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Freiburg",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "Freiburg",
+        "venue": "Away"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Hertha",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 0,
+        "opponent": "Hertha",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 2,
+        "goals_against": 1,
+        "opponent": "Bielefeld",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "WWWWDDWWWW",
+    "points_last_10": 26,
+    "goals_for_last_10": 26,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 4,
+    "failed_to_score_last_10": 0,
+    "last_updated": "2025-08-18T01:01:40.687751"
+  },
+  "Leverkusen": {
+    "league": "Bundesliga",
+    "last_10_matches": [
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      },
+      {
+        "result": "L",
+        "goals_for": 0,
+        "goals_against": 1,
+        "opponent": "RB Leipzig",
+        "venue": "Away"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Hertha",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 0,
+        "goals_against": 0,
+        "opponent": "Hertha",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      },
+      {
+        "result": "L",
+        "goals_for": 1,
+        "goals_against": 2,
+        "opponent": "Freiburg",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "W",
+        "goals_for": 3,
+        "goals_against": 1,
+        "opponent": "Augsburg",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "RB Leipzig",
+        "venue": "Home"
+      },
+      {
+        "result": "D",
+        "goals_for": 1,
+        "goals_against": 1,
+        "opponent": "RB Leipzig",
+        "venue": "Home"
+      }
+    ],
+    "form_string": "LLDDLLWWDD",
+    "points_last_10": 10,
+    "goals_for_last_10": 10,
+    "goals_against_last_10": 10,
+    "clean_sheets_last_10": 2,
+    "failed_to_score_last_10": 4,
+    "last_updated": "2025-08-18T01:01:40.688763"
+  }
+}
